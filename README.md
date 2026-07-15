@@ -2,7 +2,7 @@
 
 Computer Science graduate from Worcester State University. I build full-stack web applications, tested APIs, data products, and Linux systems tools.
 
-[Portfolio](https://yousefalihassan.com) | [Email](mailto:yhassan@worcester.edu)
+[Portfolio](https://yousefalihassan.netlify.app) | [CircuitNorth Live](https://circuitnorth-commerce.netlify.app) | [Email](mailto:yhassan@worcester.edu)
 
 ## Selected Projects
 
